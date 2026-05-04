@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  /* horizontal center */
+  align-items: center;
+  /* vertical center */
+  background: linear-gradient(to right, #dbeafe, #93c5fd);
+  font-family: Arial, sans-serif;
+}
+
+.counter-card-class {
+  width: 320px;
+  padding: 30px;
+  background: white;
+  border: 2px solid #000;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.counter-card-class h1 {
+  margin-bottom: 20px;
+}
+
+.counter-card-class h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+.counter-card-class button {
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.counter-card-class button:hover {
+  background: #1d4ed8;
+}

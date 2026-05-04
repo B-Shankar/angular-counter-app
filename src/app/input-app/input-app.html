@@ -1,0 +1,7 @@
+<hr />
+<div class="counter-card-class">
+  <span>Name: {{name()}}</span>
+  <br />
+  <input type="text" (input)="handleInputValue($event.target.value)" [value]="name()" />
+  <button (click)="resetToDefault()">Set to Default</button>
+</div>
